@@ -1,0 +1,232 @@
+[
+  {
+    "run": 0,
+    "RFC": {
+      "best_params": {
+        "max_depth": 10,
+        "n_estimators": 50
+      },
+      "best_cv_score_pct": 91.82465796895173
+    },
+    "KNN": {
+      "best_params": {
+        "n_neighbors": 25
+      },
+      "best_cv_score_pct": 90.85714362330279
+    },
+    "SVM": {
+      "best_params": {
+        "C": 1000,
+        "kernel": "rbf"
+      },
+      "best_cv_score_pct": 91.09089088574018
+    }
+  },
+  {
+    "run": 1,
+    "RFC": {
+      "best_params": {
+        "max_depth": 10,
+        "n_estimators": 50
+      },
+      "best_cv_score_pct": 91.38958628415583
+    },
+    "KNN": {
+      "best_params": {
+        "n_neighbors": 25
+      },
+      "best_cv_score_pct": 90.59737890689657
+    },
+    "SVM": {
+      "best_params": {
+        "C": 1000,
+        "kernel": "rbf"
+      },
+      "best_cv_score_pct": 91.05839594712096
+    }
+  },
+  {
+    "run": 2,
+    "RFC": {
+      "best_params": {
+        "max_depth": 10,
+        "n_estimators": 50
+      },
+      "best_cv_score_pct": 91.50649343487136
+    },
+    "KNN": {
+      "best_params": {
+        "n_neighbors": 25
+      },
+      "best_cv_score_pct": 90.8182053519733
+    },
+    "SVM": {
+      "best_params": {
+        "C": 1000,
+        "kernel": "rbf"
+      },
+      "best_cv_score_pct": 90.86363755147994
+    }
+  },
+  {
+    "run": 3,
+    "RFC": {
+      "best_params": {
+        "max_depth": 10,
+        "n_estimators": 50
+      },
+      "best_cv_score_pct": 91.77920047171165
+    },
+    "KNN": {
+      "best_params": {
+        "n_neighbors": 25
+      },
+      "best_cv_score_pct": 90.92853129733128
+    },
+    "SVM": {
+      "best_params": {
+        "C": 100,
+        "kernel": "rbf"
+      },
+      "best_cv_score_pct": 91.01297513159437
+    }
+  },
+  {
+    "run": 4,
+    "RFC": {
+      "best_params": {
+        "max_depth": 10,
+        "n_estimators": 25
+      },
+      "best_cv_score_pct": 91.77919667705163
+    },
+    "KNN": {
+      "best_params": {
+        "n_neighbors": 25
+      },
+      "best_cv_score_pct": 90.6428300797033
+    },
+    "SVM": {
+      "best_params": {
+        "C": 1000,
+        "kernel": "rbf"
+      },
+      "best_cv_score_pct": 91.06490631882485
+    }
+  },
+  {
+    "run": 5,
+    "RFC": {
+      "best_params": {
+        "max_depth": 10,
+        "n_estimators": 25
+      },
+      "best_cv_score_pct": 91.36366749134748
+    },
+    "KNN": {
+      "best_params": {
+        "n_neighbors": 25
+      },
+      "best_cv_score_pct": 90.56495353704435
+    },
+    "SVM": {
+      "best_params": {
+        "C": 100,
+        "kernel": "rbf"
+      },
+      "best_cv_score_pct": 90.90261882895628
+    }
+  },
+  {
+    "run": 6,
+    "RFC": {
+      "best_params": {
+        "max_depth": 25,
+        "n_estimators": 50
+      },
+      "best_cv_score_pct": 91.53246282314662
+    },
+    "KNN": {
+      "best_params": {
+        "n_neighbors": 25
+      },
+      "best_cv_score_pct": 90.81818384889986
+    },
+    "SVM": {
+      "best_params": {
+        "C": 1000,
+        "kernel": "rbf"
+      },
+      "best_cv_score_pct": 90.96751889924097
+    }
+  },
+  {
+    "run": 7,
+    "RFC": {
+      "best_params": {
+        "max_depth": 10,
+        "n_estimators": 50
+      },
+      "best_cv_score_pct": 91.82464532008501
+    },
+    "KNN": {
+      "best_params": {
+        "n_neighbors": 25
+      },
+      "best_cv_score_pct": 91.05842503951442
+    },
+    "SVM": {
+      "best_params": {
+        "C": 100,
+        "kernel": "rbf"
+      },
+      "best_cv_score_pct": 91.11038025959168
+    }
+  },
+  {
+    "run": 8,
+    "RFC": {
+      "best_params": {
+        "max_depth": 10,
+        "n_estimators": 50
+      },
+      "best_cv_score_pct": 91.77921185569171
+    },
+    "KNN": {
+      "best_params": {
+        "n_neighbors": 25
+      },
+      "best_cv_score_pct": 90.88961705884859
+    },
+    "SVM": {
+      "best_params": {
+        "C": 1000,
+        "kernel": "rbf"
+      },
+      "best_cv_score_pct": 91.29219506991193
+    }
+  },
+  {
+    "run": 9,
+    "RFC": {
+      "best_params": {
+        "max_depth": 50,
+        "n_estimators": 50
+      },
+      "best_cv_score_pct": 91.49997800362077
+    },
+    "KNN": {
+      "best_params": {
+        "n_neighbors": 25
+      },
+      "best_cv_score_pct": 90.68831540445017
+    },
+    "SVM": {
+      "best_params": {
+        "C": 100,
+        "kernel": "rbf"
+      },
+      "best_cv_score_pct": 90.88961958862191
+    }
+  }
+]

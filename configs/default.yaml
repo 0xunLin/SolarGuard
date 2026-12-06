@@ -1,0 +1,99 @@
+seed: 42
+device: "cpu"
+
+paths:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  tables_dir: "reports/tables"
+  figures_dir: "reports/figures"
+
+data:
+  source: "auto" # "auto" | "pvwatts" | "synthetic"
+  samples_per_class: 4400 # 4400 * 5 = 22000 (Sec V); set 4000 for 20000 (Sec II-A)
+  pvwatts:
+    endpoint: "https://developer.nlr.gov/api/pvwatts/v8.json"
+    lat: 33.4255
+    lon: -111.9400 # Tempe / ASU Research Park, AZ
+    system_capacity: 1.0
+    azimuth: 180.0
+    tilt: 33.0
+    array_type: 1
+    module_type: 0
+    losses: 14.0
+    timeframe: "hourly"
+    timeout_sec: 30
+    cache_file: "data/raw/pvwatts_v8_cache.json"
+  processed_npz: "data/processed/pv_fault_dataset.npz"
+  processed_csv: "data/processed/pv_fault_dataset.csv"
+  summary_json: "reports/tables/dataset_summary.json"
+
+tsne:
+  perplexity: 30.0
+  max_iter: 1000
+  learning_rate: "auto"
+  subsample: null
+  output_figure: "reports/figures/fig4_tsne.png"
+
+autoencoder:
+  hidden_dims: [8, 2, 8]
+  epochs: 50
+  batch_size: 64
+  lr: 0.001
+  train_fraction: 0.7
+  output_figure: "reports/figures/fig6_ae_histogram.png"
+  output_json: "reports/tables/autoencoder_metrics.json"
+
+supervised:
+  num_hidden_layers: 3
+  hidden_dim: 50
+  activation: "tanh"
+  epochs: 100
+  batch_size: 128
+  lr: 0.001
+  test_size: 0.30
+  n_monte_carlo: 10
+  n_jobs: -1
+  dropout_probs: [0.1, 0.2, 0.3, 0.4, 0.5]
+  concrete_dropout:
+    init_min: 0.03
+    init_max: 0.10
+    temperature: 0.1
+    weight_regularizer: 0.0001
+    dropout_regularizer: 0.0001
+  baselines:
+    cv_folds: 3
+    rfc_grid:
+      max_depth: [10, 25, 50, 100]
+      n_estimators: [5, 10, 25, 50]
+    knn_grid:
+      n_neighbors: [5, 10, 25, 50, 100, 200]
+      metric: "euclidean"
+    svm_grid:
+      C: [1, 10, 100, 1000]
+      kernel: ["linear", "rbf"]
+  table3_csv: "reports/tables/table3_classifiers.csv"
+  table3_json: "reports/tables/table3_classifiers.json"
+  table3_md: "reports/tables/table3_classifiers.md"
+  baselines_cv_json: "reports/tables/baselines_gridsearch.json"
+  confusion_figure: "reports/figures/fig8_confusion_matrix.png"
+
+pruning:
+  widths: [50, 100, 200, 500, 1000]
+  num_hidden_layers: 3
+  activation: "relu"
+  epochs: 150
+  batch_size: 128
+  lr: 0.05
+  momentum: 0.0
+  prune_fraction_per_iter: 0.10
+  max_iterations: 20 # 21 checkpoints: 0% up to 1 - 0.9^20 = 87.84%
+  n_monte_carlo: 5
+  test_size: 0.30
+  n_jobs: 4
+  convergence_width: 100
+  convergence_prune_iters: [0, 2, 5] # 0% (No Pruning), 19.0% (~20%), 40.95% (~40%)
+  results_csv: "reports/tables/pruning_results.csv"
+  results_json: "reports/tables/pruning_results.json"
+  fig9_path: "reports/figures/fig9_pruning_compression.png"
+  fig10_path: "reports/figures/fig10_pruning_loss_convergence.png"
+  fig11_path: "reports/figures/fig11_pruning_accuracy_curve.png"

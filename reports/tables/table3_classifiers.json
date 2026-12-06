@@ -1,0 +1,127 @@
+[
+  {
+    "architecture": "Fully Connected",
+    "train_acc_mean_pct": 91.58376623376623,
+    "train_acc_std_pct": 0.4214525837114824,
+    "test_acc_mean_pct": 91.18636363636364,
+    "test_acc_std_pct": 0.4535367595757816,
+    "test_acc_change_pct": 0.0,
+    "rwa_mean_pct": 98.87808504556514,
+    "rwa_std_pct": 0.4120933465477601,
+    "train_time_s_mean": 15.120893312200314,
+    "test_time_ms_mean": 7.844154499616707
+  },
+  {
+    "architecture": "Concrete Dropout",
+    "train_acc_mean_pct": 91.02727272727273,
+    "train_acc_std_pct": 0.14184410590324162,
+    "test_acc_mean_pct": 90.90757575757576,
+    "test_acc_std_pct": 0.24360036670604535,
+    "test_acc_change_pct": -0.278787878787881,
+    "rwa_mean_pct": 99.01731250143919,
+    "rwa_std_pct": 0.2823608499165761,
+    "train_time_s_mean": 46.528373222499795,
+    "test_time_ms_mean": 9.812549399975978,
+    "mean_learned_dropout_probs": [
+      0.01171353068202734,
+      0.059466504491865635,
+      0.015966187976300717
+    ]
+  },
+  {
+    "architecture": "Dropout p=0.1",
+    "train_acc_mean_pct": 91.20844155844156,
+    "train_acc_std_pct": 0.20430206092077532,
+    "test_acc_mean_pct": 91.10454545454546,
+    "test_acc_std_pct": 0.13777885156132427,
+    "test_acc_change_pct": -0.08181818181817846,
+    "rwa_mean_pct": 99.01836215396136,
+    "rwa_std_pct": 0.21407886475410315,
+    "train_time_s_mean": 18.126689498100312,
+    "test_time_ms_mean": 7.468699099990772
+  },
+  {
+    "architecture": "Dropout p=0.2",
+    "train_acc_mean_pct": 91.09285714285716,
+    "train_acc_std_pct": 0.18371115690634024,
+    "test_acc_mean_pct": 91.00454545454546,
+    "test_acc_std_pct": 0.16515151515151544,
+    "test_acc_change_pct": -0.18181818181817277,
+    "rwa_mean_pct": 99.14904313722124,
+    "rwa_std_pct": 0.12162805712026138,
+    "train_time_s_mean": 18.11111329200012,
+    "test_time_ms_mean": 5.137945000024047
+  },
+  {
+    "architecture": "Dropout p=0.3",
+    "train_acc_mean_pct": 90.86298701298702,
+    "train_acc_std_pct": 0.22314337716698313,
+    "test_acc_mean_pct": 90.86212121212121,
+    "test_acc_std_pct": 0.22630602487833887,
+    "test_acc_change_pct": -0.3242424242424278,
+    "rwa_mean_pct": 99.09768895827146,
+    "rwa_std_pct": 0.16381979352909604,
+    "train_time_s_mean": 18.97594198509996,
+    "test_time_ms_mean": 6.864906500231882
+  },
+  {
+    "architecture": "Dropout p=0.4",
+    "train_acc_mean_pct": 90.61363636363635,
+    "train_acc_std_pct": 0.17092236359468188,
+    "test_acc_mean_pct": 90.6590909090909,
+    "test_acc_std_pct": 0.19335256862609035,
+    "test_acc_change_pct": -0.5272727272727309,
+    "rwa_mean_pct": 98.99244474010162,
+    "rwa_std_pct": 0.21278163669011604,
+    "train_time_s_mean": 22.364588893999827,
+    "test_time_ms_mean": 6.396578700150712
+  },
+  {
+    "architecture": "Dropout p=0.5",
+    "train_acc_mean_pct": 90.55584415584416,
+    "train_acc_std_pct": 0.179112521416145,
+    "test_acc_mean_pct": 90.53484848484848,
+    "test_acc_std_pct": 0.26634364043950864,
+    "test_acc_change_pct": -0.6515151515151558,
+    "rwa_mean_pct": 98.8484889531634,
+    "rwa_std_pct": 0.26416633355615105,
+    "train_time_s_mean": 21.072485324999796,
+    "test_time_ms_mean": 5.855851000160328
+  },
+  {
+    "architecture": "RFC",
+    "train_acc_mean_pct": 95.59935064935065,
+    "train_acc_std_pct": 2.207752195970511,
+    "test_acc_mean_pct": 91.5939393939394,
+    "test_acc_std_pct": 0.3858017304349632,
+    "test_acc_change_pct": 0.40757575757575637,
+    "rwa_mean_pct": 98.8682957369457,
+    "rwa_std_pct": 0.09834620261539842,
+    "train_time_s_mean": 5.388039238499914,
+    "test_time_ms_mean": 14.39167290009209
+  },
+  {
+    "architecture": "KNN",
+    "train_acc_mean_pct": 91.77792207792207,
+    "train_acc_std_pct": 0.18539614926944994,
+    "test_acc_mean_pct": 90.9560606060606,
+    "test_acc_std_pct": 0.2455714274648924,
+    "test_acc_change_pct": -0.230303030303034,
+    "rwa_mean_pct": 97.60521581737757,
+    "rwa_std_pct": 0.17980101581582525,
+    "train_time_s_mean": 0.6080629492998924,
+    "test_time_ms_mean": 79.18512870037375
+  },
+  {
+    "architecture": "SVM",
+    "train_acc_mean_pct": 91.28376623376623,
+    "train_acc_std_pct": 0.18246753246753378,
+    "test_acc_mean_pct": 91.03939393939395,
+    "test_acc_std_pct": 0.25228068965503214,
+    "test_acc_change_pct": -0.1469696969696912,
+    "rwa_mean_pct": 99.2754378943078,
+    "rwa_std_pct": 0.1124510140174971,
+    "train_time_s_mean": 16.682237766699835,
+    "test_time_ms_mean": 416.5743704996203
+  }
+]
